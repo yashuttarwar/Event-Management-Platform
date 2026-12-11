@@ -1,0 +1,11 @@
+1. Install Node.js 18+ and MongoDB (local) or create a MongoDB Atlas database.
+2. Open this folder in VS Code.
+3. Copy server/.env.example to server/.env and fill in MONGODB_URI and JWT_SECRET.
+4. Open terminal in the project root and run:
+   npm install
+   npm run install:all
+   npm run dev
+5. Open http://localhost:5173
+6. API health check: http://localhost:5000/api/health
+
+Keep the backend terminal running. Never commit server/.env.
